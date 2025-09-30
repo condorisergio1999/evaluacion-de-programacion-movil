@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!-- Tablero 4x4 -->
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:rowCount="4"
+        android:columnCount="4"
+        android:layout_gravity="center">
+
+        <!-- Fila 0 -->
+        <Button android:id="@+id/BTN00" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN01" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN02" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN03" style="@style/BoardButton"/>
+
+        <!-- Fila 1 -->
+        <Button android:id="@+id/BTN10" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN11" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN12" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN13" style="@style/BoardButton"/>
+
+        <!-- Fila 2 -->
+        <Button android:id="@+id/BTN20" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN21" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN22" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN23" style="@style/BoardButton"/>
+
+        <!-- Fila 3 -->
+        <Button android:id="@+id/BTN30" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN31" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN32" style="@style/BoardButton"/>
+        <Button android:id="@+id/BTN33" style="@style/BoardButton"/>
+    </GridLayout>
+
+    <!-- Botones de control -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/BTNRestartGame"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reiniciar"/>
+
+        <Button
+            android:id="@+id/BTNShuffle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Desordenar"
+            android:layout_marginStart="20dp"/>
+    </LinearLayout>
+
+</LinearLayout>

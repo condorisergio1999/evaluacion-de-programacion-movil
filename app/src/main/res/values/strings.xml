@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Puzzle_4X4</string>
+    <string name="title">8 PUZZLE</string>
+    <string name="playerx">OPERACION EXITOZA</string>
+    <string name="restargame">REINICIAR</string>
+    <string name="shuffle">DESORDENAR</string>
+</resources>
